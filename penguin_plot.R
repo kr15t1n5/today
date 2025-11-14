@@ -5,7 +5,7 @@ library(ggplot2)
 ############################################################################
 
 # AIM: investigate possible relations between mass and flipper length
-  # a) between different species
+  # a) between 3 different species
   # b) between different islands
 
 ############################################################################
